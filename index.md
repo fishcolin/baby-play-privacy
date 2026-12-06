@@ -9,7 +9,7 @@ title: "Baby Play: Privacy Policy"
 Baby Play is a toy app for babies and toddlers. It is built so that it does not need, collect or share any information about you or your child.
 
 ## What we collect
-Nothing. Baby Play does not collect, store or transmit any personal information or usage data. It has no accounts, no analytics, no advertising and no third-party software that collects data. The app does not use the internet.
+Nothing. Baby Play does not collect, store or transmit any personal information or usage data. It has no accounts, no analytics, no advertising and no third-party software that collects data. The app itself never connects to the internet; the one link to this policy opens in Safari, after a question for grown-ups.
 
 ## Camera
 The Mirror toy uses the front camera only to show a live picture on the screen. Nothing from the camera is recorded, saved or sent anywhere. You can refuse or withdraw camera permission in iOS Settings at any time; the rest of the app works without it.
@@ -27,4 +27,4 @@ Baby Play is a one-time purchase handled by Apple's App Store. We do not receive
 If this policy changes, the new version will be posted at this address with a new effective date.
 
 ## Contact
-Questions about this policy: open an issue at [github.com/fishcolin/baby-play-privacy/issues](https://github.com/fishcolin/baby-play-privacy/issues).
+Questions about this policy: open an issue at github.com/fishcolin/baby-play-privacy/issues.
