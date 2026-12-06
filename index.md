@@ -26,5 +26,8 @@ Baby Play is a one-time purchase handled by Apple's App Store. We do not receive
 ## Changes
 If this policy changes, the new version will be posted at this address with a new effective date.
 
+## This page
+This page is hosted by GitHub, which may log visits to it under GitHub's own privacy statement. Baby Play itself does not see those logs.
+
 ## Contact
 Questions about this policy: open an issue at github.com/fishcolin/baby-play-privacy/issues.
